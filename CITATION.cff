@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this research notebook and its upstream sources if you reuse its original analysis."
+title: "Linear A Decipherment: Open Research Notebook"
+type: software
+authors:
+  - family-names: "Akin"
+    given-names: "Enes"
+    orcid: ""
+repository-code: "https://github.com/enesakn16/linear-a-decipherment"
+date-released: "2026-12-30"
+abstract: "Exploratory computational and comparative research notes on the undeciphered Linear A script; no decipherment is claimed."
+keywords:
+  - "Linear A"
+  - "Minoan"
+  - "computational epigraphy"
+  - "ancient accounting"

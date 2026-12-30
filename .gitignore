@@ -1,0 +1,14 @@
+# Source material (mixed licensing and large upstream files)
+data/corpus.json
+data/*.json
+data/*.jsonl
+data/*.sqlite
+data/*.db
+data/*.xlsx
+*.pdf
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.DS_Store
