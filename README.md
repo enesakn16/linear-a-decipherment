@@ -113,3 +113,7 @@ The optional workbook adapter requires openpyxl. Raw corpus not included. v0.5.0
 python analysis/post_stage50_sign_audit.py /path/to/Linear_A_692.xlsx A624 A334 A306
 ```
 New audit utility is untested in this update. v0.9.0 is a documentation milestone, not a tagged release.
+
+## Licensing of original material
+
+Original software and tests: [GPL-3.0-only](https://www.gnu.org/licenses/gpl-3.0.txt). Original copyrightable research documentation and reports: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). See [LICENSE](LICENSE) for scope, attribution and third-party exclusions. Scientific facts and ancient inscriptions are not exclusively owned by this project. Third-party source licenses remain unchanged.

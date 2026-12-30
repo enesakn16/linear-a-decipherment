@@ -1,19 +1,17 @@
 Copyright (c) 2026 Enes AKIN
 
-The original research prose, original scripts, and project-specific arrangement
-in this repository are published for public inspection. No blanket permission
-to redistribute or relicense third-party datasets, photographs, transcriptions
-or editions is granted.
+This repository uses separate licenses for different categories of original material, to the extent the repository owner holds the relevant rights.
 
-Until a separate licence is selected for the original material by the
-repository owner, all rights not expressly granted are reserved.
+1. Original Python source code, tests and software build/CI configuration: GNU General Public License, version 3 only (SPDX: GPL-3.0-only).
+Full license text: https://www.gnu.org/licenses/gpl-3.0.txt
 
-THIRD-PARTY DATA DISCLAIMER:
-This repository deliberately excludes the merged Linear A corpus.json.
-The original dataset is published by Navarre-AI/linear-a under a source-specific
-licence structure that includes CC BY 4.0 and CC BY-NC-SA 4.0 components,
-and other upstream restrictions. See:
-https://github.com/Navarre-AI/linear-a/blob/master/LICENSE
-https://github.com/Navarre-AI/linear-a/blob/master/CREDITS.md
+2. Original research prose, documentation, hypothesis registers and copyrightable original analytical reports: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (SPDX: CC-BY-NC-SA-4.0).
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
 
-Do not interpret this file as superseding any third-party source licence.
+Attribution: Enes AKIN, Linear A Decipherment, https://github.com/enesakn16/linear-a-decipherment. Indicate changes and retain applicable notices.
+
+3. Third-party material is excluded from these grants. Underlying datasets, transcriptions, photographs, scholarly editions, quotations and other third-party content remain subject to their respective rights and licenses. No upstream material is relicensed here. Facts and public-domain material are not restricted by this notice.
+
+The merged corpus.json and source workbook are not redistributed pending source-specific license review. Upstream: https://github.com/Navarre-AI/linear-a
+
+No claim of exclusive ownership over ancient inscriptions, facts, ideas, or scientific discoveries is made. No warranty is provided. The linked official license texts govern the respective grants.
