@@ -74,3 +74,7 @@ The English analyses, hypothesis tables and original Python code in this reposit
 Research coordination: [Enes](https://github.com/enesakn16). Research documentation, exploratory computation and editorial assistance: OpenAI ChatGPT. Any substantive interpretation requires independent epigraphic and linguistic peer review.
 
 **Version:** preliminary research archive, 2026-12-30. **Not a scholarly publication or a decipherment announcement.**
+
+## Stage 25 continuation (v0.2.0 research milestone)
+
+Stages 16–24 are archived in [administrative grammar](research/14_administrative_grammar.md), [ritual syntax](research/15_ritual_syntax.md), [morphology](research/16_morphological_screening.md), [QE analysis](research/17_qe_particle_analysis.md), and [language comparison](research/18_language_family_comparison.md). See the [audit and limitations](findings/stages_16_25_audit.md) and [reported counts](results/stages_22_23_reported.json). New scripts reproduce aggregate arithmetic and provide a generic word-list screen; the original Excel extraction has not been independently rerun in this update.

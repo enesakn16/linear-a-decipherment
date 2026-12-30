@@ -1,0 +1,5 @@
+# Stages 16–18: Administrative grammar and oil categories
+Working notes, not independently verified epigraphy. Preserve the earlier oil co-occurrence snapshot as the baseline. A610/A618/A622 are a candidate family; A617/A618 variant equivalence and DI/MI association require catalogue crosswalks and oil-only controls. TY 3a reported selected sums: A618 66.25, A610 50.5, A611 8, A619 2+D, A620 1, A621 1; verify lineation and fractions before pooling. Universal U:KI 4:1 is rejected.
+HT 34: candidate 100 = PA3 70 + KI-RO 30; alternate reading 37 must be checked against erasure. HT 9 reported TE 31.75 and PA3 24, difference 7.75 (computed, not an attested KI-RO). Earlier selected subset 26.75 and 21 is not the full account. 
+HT 86a / HT 95a / HT 95b selected entries: DA-ME 20/10/10, MI-NU-TE 20/10/10, SA-RU 20/20/10, KU-NI-SU 20/10/10, DI-DE-RU 20/10/10. Four of five satisfy additive relation; SA-RU does not. Different grain signs and headings A-DU/A-KA-RU confound interpretation. No evidence of a universal accounting identity.
+Next: verify physical readings, commodity units, chronology and all PA3/TE/KI-RO contexts before interpreting transaction roles.

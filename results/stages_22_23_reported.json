@@ -1,0 +1,38 @@
+{
+  "status": "historical dialogue counts; not independently reproduced in stage 25",
+  "records": 692,
+  "tokens": 925,
+  "types": 655,
+  "suffixes": 51,
+  "matches": 86,
+  "qe_table": [
+    [
+      4,
+      2
+    ],
+    [
+      82,
+      567
+    ]
+  ],
+  "qe_alias_sensitivity": [
+    [
+      3,
+      3
+    ],
+    [
+      82,
+      566
+    ]
+  ],
+  "ti_table": [
+    [
+      5,
+      25
+    ],
+    [
+      81,
+      544
+    ]
+  ]
+}

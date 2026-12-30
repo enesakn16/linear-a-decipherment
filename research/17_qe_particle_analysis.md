@@ -1,0 +1,5 @@
+# Stage 23: QE sensitivity analysis
+Reported final-QE types: KA-PA-QE (HT 6a), SA-RO-QE (HT 62+73), KU-MI-NA-QE (HT 54a, HT Wc 3014), PA-TA-QE (HT 31), PA-NU-QE (ZA 14), JA-QE (KN Za 17). Uncertain THE Zg 16 excluded.
+HT Wc 3014 and its a/b subrecords may split KU-MI-NA-QE into KU-MI-NA and QE. Removing these aliases reportedly changes the table from [[4,2],[82,567]] to [[3,3],[82,566]]. Exact Fisher upper-tail probabilities are recomputed by analysis/suffix_statistics.py. Neither result establishes significance after 51 comparisons.
+Reported standalone QE records: HT 111b, HT 146, HT 27a, HT 55b, HT Wc 3014b, KH 50, PK 3, THE Zg 16. These are catalogue entries, not eight independently verified tokens. HT 6a includes KA-PA and KA-PA-QE in different positions; HT 31 has PA-TA-QE at end, ZA 14 PA-NU-QE before JA-WI. Strict list-final model is challenged. Internal QE in DA-QE-RA and initial QE in QE-PI-TA do not rule out a homophonous suffix.
+Competing models: conjunction, adjective, case/affiliation, administrative category, lexical syllable. Linear B -qe and proposed Hurrian parallels are hypotheses, not translations. No independent semantic validation.

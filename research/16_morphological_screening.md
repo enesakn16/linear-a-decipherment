@@ -1,0 +1,5 @@
+# Stage 22: Exploratory suffix screening
+Historical dialogue reports analysis of Linear_A_692.xlsx: 692 records, 925 filtered tokens, 655 types, 51 final syllables, 86 base-extension matches. These are archived reported counts, not a fresh run in stage 25. Filter: at least two hyphen-separated alphabetic syllables; require an independently listed base of at least two syllables.
+Suffix: types / base matches: QE 6/4; TI 30/5; RE 32/5; JA 35/5; TE 35/3; NA 31/2; SI 22/0; MA 20/0. QE selected post hoc; multiple comparisons and dependent forms invalidate confirmatory inference.
+TI pairs: DA-KU-SE-NE, SA-MA, RI-RU-MA, JA-KU, QA-KI with TI appended. RE pairs: MA-RU, A-DU, PA-JA, DU-RA, A-TA with RE appended. SI/TI replacement candidates I, JA, KA are only one-syllable bases and weak evidence.
+Use analysis/morphology_scan.py on a locally prepared one-word-per-line export. It does not claim to recreate the original Excel extraction. Preserve record and physical-object metadata separately for independent validation.

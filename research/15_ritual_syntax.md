@@ -1,0 +1,6 @@
+# Stages 19–21: Ritual morphology and syntax
+KI-RO, KI-RA, KI-RU, KI-RI-SI and KI-RI-TA2 are comparison candidates, not a demonstrated root family. Cross-script readings are uncertain. SI/TI alternation is confounded by RU and other changes and damaged readings.
+Reported opening formula inventory (selected literature sample, not independently re-extracted): A-TA-I-*301-WA-JA 11; TA-NA-I-*301-TI, TA-NA-I-*301-U-TI-NU, A-NA-TI-*301-WA-JA, A-TA-I-*301-WA-E, A-TA-I-*301-DE-KA, JA-TA-I-*301-U-JA each 1. 17 instances, seven observed combinations of four starts and six endings. Selection by formula family makes *301 invariance circular. No phonetic value inferred.
+PK Za 11 has reported WA-E, TI and I-PI-NA-MI-NA variants; PK Za 10 reportedly combines SI with MI-NA, challenging obligatory agreement. Verify readings.
+SY Za 2 reported A-TA-I-*301-WA-JA, JA-SU-MA-TU, uncertain OLIV/RE, U-NA-KA-NA-SI, OLE, A-JA. Oil adjacency cannot distinguish verb, noun, adjective or ritual category. ZA Zb 3 reportedly VIN 32 and A-TA-I-*301-DE-KA; four shared signs out of six with standard opening. Storage vessel does not exclude ritual use.
+JA-SA-SA-RA-ME and I-DA are possible slot alternatives, not translated deity names. Reported external 77/78 pairwise order agreement needs independent replication; pairs are not independent texts.
