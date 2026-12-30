@@ -1,0 +1,32 @@
+# Post-stage-50 research archive (through approximately stage 90)
+
+This is a retrospective English reconstruction from research conversation notes, not a fresh execution log. All numerical results below are historical reports requiring reproduction. No novel decipherment or academic priority is established.
+
+## Corpus and alignment (51–56)
+The working workbook Linear_A_692.xlsx contains 692 catalogue rows, reportedly 638 with raw transcriptions and 388 transcribed tablet rows. SHA-256 reported: c3cb6f3d63a9ae7f694080578217ea1180ab1d6f099fda22984613224148a02c. Sheet Kayıtlar; columns 0 identifier, 1 site, 2 object, 4 editorial words, 7 raw transcription. Faces are not independent objects. Stage 52 reported 909 word-record relations: 764 exact, 97 one mismatch, 34 missing, 14 other. Exact vocabulary 556 types; dual-use NI/WA/MU/AU normalization 607; expanded normalization 624. Normalization is not proof of reading accuracy.
+
+## Arithmetic and fractions (57–60)
+Stage 57: 23 symbolic KU-RO equations, 21 constant, rank one across eight fraction variables. HT104 yields 2J=1 under complete homogeneous accounting assumptions. Grid of 15,552 assignments: 5,184 tied best at 9/23 equations; other fractions unidentified. HT9a inconsistent under simple accounting. Stage 59: reported 127 tablets, 551 pairs, 517 distinct sign pairs; equal-quantity permutation result p=.9736, no general excess. A308/A550 p=.0298 and triple with A614 p=.0066 exploratory, unadjusted. Stage 60: 321 fraction runs, 369 expanded symbols; strict subunit rule contradicted by JJ if J=1/2. Conditional constraints do not uniquely determine fractions.
+
+## Sign distributions (61–64)
+AB79: 31 raw occurrences in 31 records; nasal-series adjacency exploratory (5/17 vs 188/1801 types, p=.0273); TA/ZU aliases not independent phonetic evidence. AB118: 26 occurrences in 24 records, 14 editorial word types; final 10/14 vs 873/2689 positions, reported one-sided p=.00334. QA/QI/SI left adjacency 8/12 vs 81/1808, post hoc. Site stratification and aliases remain important. No phonetic assignment established.
+
+## Predictive morphology (65–69)
+Stage 65: reported masked-sign test on 392 words, 1165 positions; top-1 counts 35/71/84 for three models; not comparable to stage 49 final-only benchmark. Stage 66: 556 exact alphabetic types, 307 stems from length>=3; 39 multi-ending stems; one repeated ending pair vs permutation mean 2.19, p=.889. Stage 67: SI-prefix candidate 6/10, nominal p=.00307, Bonferroni 40=.123; damaged IO Za14 weakens evidence. Stage 68: 528 boundary-screened types; 35 extensions, 11 multi-extension families, no repeated two-tail rectangle; low-power null. Stage 69: isolated TE between separators reportedly 13 records, all HT; TE function remains unresolved.
+
+## Ritual and commodity structure (70–74)
+Stage 70: A301 43 occurrences/41 records; ritual proxy 18/56 vs 23/582, OR 11.51, p=2.82e-10; genre proxy and dependence limitations. Eight ritual texts constrain order F<S<U<P<R, not proof of syntax. Stages 71–72: SA-RA2 (raw sa AB76) 20 HT records; length-stratified permutation reported GRA and FIC p=.0008, A303 p=.0012, AB131a p=.0014; exploratory. A303 commodity identification disputed. Stage 73: A610/A618/A622 co-occurrence in six triple-bearing HT records, no proof of fixed production ratio. Stage 74: A559 four occurrences in three records; AB21f 30 occurrences/26 records; wa_TELA 45/44. A559/AB118 overlap one, p=.161. Standalone MA-RU not established as wool.
+
+## Unknown signs and quantities (75–84)
+Stages 75–79: substitution and syllabic prediction explorations, no validated sound value. Reported leave-one-out vowel model 10/43 versus majority 12/43; negative result, not rerun. Stage 80: A574 20 occurrences/12 records; GRA association OR 3.87, p=.045 unadjusted; ZA-only p=.380. I+A574 three occurrences in two records; quantity ratios do not establish semantics. Stages 81–83: A310 and regional orthography literature leads, not independently verified. Stage 84: cross-site substitution screening AB118 14 types/55 candidate pairs; AB56 22 types/17 pairs. No unique replacement. Transcription mismatches HT117a and HT128a require epigraphic review.
+
+## Recent administrative and textile work (approximately 85–90)
+DA-SI-*118 reported HT13 (19), HT85a (24), HT99b (2), HT122a (2). Different commodities and personnel cannot be summed as one unit. HT85a totals 66; group designation is a working hypothesis, not a translation. Davis and Montecchi literature leads require checking.
+Document-pair screening: reported 186 HT rows, 17,159 eligible pairs, 335 shared-word pairs; inverse-document-frequency weighting excluding general accounting terms. HT122a/HT9a totals differ (31 vs 31 J E); reject exact equality. HT86/95, HT85/122 and HT9/122 priority claims not established. Exact quantity claims require fresh extraction.
+AB164: textile logogram literature lead; HT17/19 RA-*164-TI and THE Zg15 candidate. Same-scribe and sign-variant caveats; Linear B textile ratios not transferable without proof.
+A301/AB74 textile seal-network literature lead (Weingarten); local corpus omits much sealing evidence. A646 textile hypothesis suspended. A301/A306 adjacency candidate KH11/KH84.
+A306: reported 17 tablet rows (8 HT, 9 KH), two other records; A303 overlap seven, KH six. Regional and length controls needed; women/ewe/servant interpretations competing, none established. KH4/KH11 A306 4 A303 B reported repeated template, likely known in literature. B uncertain, do not infer physical ratio.
+Khania template screen: reported 81 tablet rows, 23 distinct exact four-token templates, 24 document-template links, one repeated template. Quantity-free screen 21 ordered pairs, three recurring: A306/A303, A626/NI, A334/A624. A334 reported two rows KH6/KH7a; A624 reported 18 occurrences in nine rows, nine followed by J. KH7a A571 10 A624 J and VIR 4 A624 B yield equal per-unit numerical ratios only if J=1/2 and B=1/5. This is conditional arithmetic, not evidence for B or commodity identity. A624 is the next focused target.
+
+## Next experiment
+Freeze a corpus hash and sign aliases; extract A624 contexts with exact token boundaries, full fractional runs and document identifiers; independently verify photographs and scribal attribution; pre-register alternative commodity and ration models; hold out physical objects, not faces; compare to frequency-matched controls; correct multiple testing; verify literature priority before claiming novelty.

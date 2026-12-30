@@ -1,0 +1,39 @@
+{
+  "status": "historical_report_not_rerun",
+  "verified_novel_discoveries": 0,
+  "workbook_rows": 692,
+  "raw_rows": 638,
+  "tablet_rows": 388,
+  "stage52": {
+    "exact": 764,
+    "one_mismatch": 97,
+    "missing": 34,
+    "other": 14
+  },
+  "stage57": {
+    "equations": 23,
+    "best_satisfied": 9,
+    "tied_assignments": 5184
+  },
+  "stage64": {
+    "AB118_occurrences": 26,
+    "records": 24,
+    "types": 14,
+    "final_types": 10
+  },
+  "stage70": {
+    "A301_occurrences": 43,
+    "records": 41
+  },
+  "stage80": {
+    "A574_occurrences": 20,
+    "records": 12
+  },
+  "recent": {
+    "A306_tablet_records": 17,
+    "A624_occurrences": 18,
+    "A624_records": 9,
+    "KH_template_types": 23
+  },
+  "next_target": "A624"
+}

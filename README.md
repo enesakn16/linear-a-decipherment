@@ -104,3 +104,12 @@ python analysis/stage50_benchmark.py /path/to/Linear_A_692.xlsx
 python -m unittest discover -s tests -v
 ```
 The optional workbook adapter requires openpyxl. Raw corpus not included. v0.5.0 is a research milestone, not a tagged release.
+
+## Post-stage-50 archive — v0.9.0 research milestone
+
+[Research archive](research/28_post_stage50_archive.md) · [Evidence audit](findings/post_stage50_audit.md) · [Reported metrics](results/post_stage50_reported.json). Retrospective reconstruction through approximately stage 90; not a fresh reproduction. No verified novel discovery. Next target: A624.
+
+```bash
+python analysis/post_stage50_sign_audit.py /path/to/Linear_A_692.xlsx A624 A334 A306
+```
+New audit utility is untested in this update. v0.9.0 is a documentation milestone, not a tagged release.
