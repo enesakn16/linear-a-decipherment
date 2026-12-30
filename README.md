@@ -34,6 +34,11 @@ This project documents a cumulative research dialogue through **30 December 2026
 | [Hypothesis register](findings/hypotheses.md) | Predictions, falsifiers, status |
 | [Corrections & limitations](findings/corrections.md) | Explicitly retracts overly strong past claims |
 | [Reproduction](data/README.md) | Obtain upstream source legally; rerun scripts |
+| [Research timeline](research/11_research_timeline.md) | Chronological account of the full research process |
+| [Next experiments](research/12_next_experiments.md) | Prioritized falsification and verification tasks |
+| [Negative results](research/13_negative_results.md) | Confirmed failures and superseded counts |
+| [Snapshot metrics](results/snapshot_2026-12-30.json) | Machine-readable audit of the examined dataset |
+| [Research dictionary](data/research_dictionary.csv) | Structured word and sign candidates |
 | [Bibliography](references/bibliography.md) | Scholarly and corpus references |
 
 ## Reproducing the analysis
