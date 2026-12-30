@@ -1,0 +1,51 @@
+{
+  "source_sha256": "c3cb6f3d63a9ae7f694080578217ea1180ab1d6f099fda22984613224148a02c",
+  "reproduced": {
+    "records": 692,
+    "tokens": 925,
+    "types": 655,
+    "prefixes": 369,
+    "multi_prefixes": 44,
+    "standalone_multi": 17,
+    "ending_pairs": 58,
+    "repeated_pairs": {
+      "KU+MA": 2
+    }
+  },
+  "conditional_fisher": [
+    {
+      "table": [
+        [
+          7,
+          7
+        ],
+        [
+          27,
+          651
+        ]
+      ],
+      "p": 9.869009333314691e-7,
+      "odds_ratio": 24.11111111111111
+    },
+    {
+      "table": [
+        [
+          4,
+          7
+        ],
+        [
+          24,
+          512
+        ]
+      ],
+      "p": 0.0014234612171009104,
+      "odds_ratio": 12.19047619047619
+    }
+  ],
+  "not_reproduced": [
+    "physical object grouping",
+    "original Monte Carlo",
+    "external sign catalogue counts",
+    "full JSON corpus"
+  ]
+}

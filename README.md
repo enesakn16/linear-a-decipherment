@@ -78,3 +78,13 @@ Research coordination: [Enes](https://github.com/enesakn16). Research documentat
 ## Stage 25 continuation (v0.2.0 research milestone)
 
 Stages 16–24 are archived in [administrative grammar](research/14_administrative_grammar.md), [ritual syntax](research/15_ritual_syntax.md), [morphology](research/16_morphological_screening.md), [QE analysis](research/17_qe_particle_analysis.md), and [language comparison](research/18_language_family_comparison.md). See the [audit and limitations](findings/stages_16_25_audit.md) and [reported counts](results/stages_22_23_reported.json). New scripts reproduce aggregate arithmetic and provide a generic word-list screen; the original Excel extraction has not been independently rerun in this update.
+
+## Stage 30 continuation (v0.3.0 research milestone)
+
+[Catalogue independence](research/19_catalogue_independence.md), [Kober paradigms](research/20_kober_paradigms.md), [contextual accounting](research/21_contextual_accounting.md), [phonetic candidates](research/22_phonetic_candidates.md), [audit](findings/stages_26_30_audit.md), and [machine-readable results](results/stage_30_audit.json). Eight word-list metrics independently reproduced from the local XLSX. The original Monte Carlo and object grouping were not reproduced. Optional XLSX adapter requires openpyxl; the core scanner uses only the standard library. No new decipherment claimed.
+
+```bash
+python analysis/excel_word_export.py /path/to/Linear_A_692.xlsx > words.txt
+python analysis/kober_scan.py words.txt
+python -m unittest discover -s tests -v
+```
