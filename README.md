@@ -94,3 +94,13 @@ python -m unittest discover -s tests -v
 [Layer alignment](research/23_layer_alignment.md), [conditional morphology](research/24_conditional_morphology.md), [accounting controls](research/25_accounting_controls.md), [cross-script anchors](research/26_cross_script_anchors.md), [audit](findings/stages_31_35_audit.md), [results](results/stage_35_audit.json). Stage 35 corrected a vocabulary insertion bug: five observed internal RU/RO or RE/RO pairs, not twelve. Historical simulations and nested accounting tests are explicitly marked as not independently reproduced. No new phonetic value claimed.
 
 Run the corrected scanner with `python analysis/final_vowel_pairs.py words.txt`.
+
+## Stage 50 — v0.5.0 research milestone
+
+[Stages 36–49 archive](research/27_stages_36_49.md), [audit](findings/stages_36_50_audit.md), [recomputed results](results/stage_50_audit.json), [verified references](references/stage50_verified_sources.md). Exact-layer audit and two prediction baselines rerun; other historical experiments remain explicitly provisional. No decipherment or academic superiority claimed.
+
+```bash
+python analysis/stage50_benchmark.py /path/to/Linear_A_692.xlsx
+python -m unittest discover -s tests -v
+```
+The optional workbook adapter requires openpyxl. Raw corpus not included. v0.5.0 is a research milestone, not a tagged release.

@@ -1,0 +1,58 @@
+{
+  "status": "recomputed in stage 50 using local workbook; packaged script equivalent but not separately executed",
+  "sha256": "c3cb6f3d63a9ae7f694080578217ea1180ab1d6f099fda22984613224148a02c",
+  "records": 692,
+  "relations": 909,
+  "exact": 764,
+  "types": 556,
+  "sites": {
+    "Haghia Triada": [
+      319,
+      237,
+      6,
+      12,
+      32
+    ],
+    "Khania": [
+      513,
+      43,
+      2,
+      5,
+      8
+    ],
+    "Phaistos": [
+      534,
+      22,
+      2,
+      2,
+      4
+    ],
+    "Zakros": [
+      495,
+      61,
+      1,
+      5,
+      7
+    ],
+    "Knossos": [
+      527,
+      29,
+      2,
+      1,
+      2
+    ]
+  },
+  "columns": [
+    "train",
+    "test",
+    "M0_top1",
+    "M1_top1",
+    "M1_top3"
+  ],
+  "totals": {
+    "test": 392,
+    "M0_top1": 13,
+    "M1_top1": 25,
+    "M1_top3": 53
+  }
+}
