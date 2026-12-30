@@ -1,0 +1,94 @@
+{
+  "project": "Linear A Decipherment: exploratory audit",
+  "date": "2026-12-30",
+  "source_note": "User-supplied local copy of upstream Navarre-AI merged corpus; not redistributed",
+  "sha256": "fc13999aec5c2b8ce3bc73cdd6713e2bed2a7f8cb393ef82e2098135a1617500",
+  "record_ids": 1884,
+  "nonempty_word_records": 695,
+  "word_tokens_in_available_word_lists": 1812,
+  "distinct_raw_word_strings": 1215,
+  "nonempty_structured_sign_records": 762,
+  "nonempty_unicode_text_records": 1709,
+  "structured_sign_occurrences": 4936,
+  "structured_role_counts": {
+    "syllabogram": 3287,
+    "logogram": 1175,
+    "fraction": 313,
+    "erasure": 100,
+    "transaction": 61
+  },
+  "selected_structured_signs": {
+    "A610": {
+      "occurrences": 22,
+      "record_count": 12
+    },
+    "A618": {
+      "occurrences": 20,
+      "record_count": 15
+    },
+    "A622": {
+      "occurrences": 19,
+      "record_count": 13
+    },
+    "A608": {
+      "occurrences": 12,
+      "record_count": 8
+    },
+    "A646": {
+      "occurrences": 1,
+      "record_count": 1
+    },
+    "A305": {
+      "occurrences": 18,
+      "record_count": 17
+    },
+    "A537": {
+      "occurrences": 1,
+      "record_count": 1
+    }
+  },
+  "selected_pair_counts": {
+    "A610_A618": {
+      "shared": 6,
+      "union": 21,
+      "jaccard": 0.2857142857142857
+    },
+    "A610_A622": {
+      "shared": 7,
+      "union": 18,
+      "jaccard": 0.3888888888888889
+    },
+    "A618_A622": {
+      "shared": 8,
+      "union": 20,
+      "jaccard": 0.4
+    }
+  },
+  "triple_shared_records": [
+    "HT 101",
+    "HT 28a",
+    "HT 42+59",
+    "HT 91",
+    "TY 3a"
+  ],
+  "word_association": {
+    "word": "ki-ro",
+    "sign": "A618",
+    "eligible_records_with_both_sign_and_word_layers": 496,
+    "sign_and_word": 0,
+    "sign_without_word": 14,
+    "word_without_sign": 12,
+    "neither": 470,
+    "null_independence_expected_joint": 0.3387096774193548
+  },
+  "examples": {
+    "HT_104": "45.5+20.5+29=95 under J=1/2",
+    "HT_117a": "10 separate unit entries precede KU-RO 10 in KI-RO section"
+  },
+  "cautions": [
+    "Record IDs are not independent physical objects",
+    "Word and glyph layers are differently sourced and incomplete",
+    "No full palaeographic inspection performed",
+    "Do not treat catalogue commodity names as Minoan pronunciations"
+  ]
+}

@@ -1,0 +1,38 @@
+sign_or_word,working_gloss,status,evidence_or_reason,priority
+KU-RO,total,supported_function,Repeated totaling context,high
+PO-TO-KU-RO,grand_total,supported_function,Aggregate totaling contexts,high
+KI-RO,shortfall_obligation,working,Administrative contrast and list context,high
+A-KI-RO,related_accounting_form,weak,Single sparse attestation,medium
+PA-I-TO,Phaistos_name,supported_comparative,Toponymic correspondence,medium
+A302,oil_logogram,catalogue_based,Commodity sign identification,high
+A610,possible_OLE_plus_U,working,Compound sign table and distribution,high
+A618,possible_OLE_plus_KI,working,Oil sign-series candidate,high
+A622,possible_OLE_plus_MI,working,Oil sign-series candidate,high
+A619,possible_OLE_plus_KI_plus_U,working,Multicomponent candidate,medium
+A620,possible_OLE_plus_KI_plus_ME,working,Multicomponent candidate,medium
+A646,possible_aromatic_root,weak,Comparative Linear B candidate; only HT33 in inspected structured data,medium
+AB131,linear_A_wine_sign_family,supported_category,Conventional VIN logogram,high
+AB120,grain_sign_family,supported_category,Conventional GRA category,high
+AB122,olive_sign_family,supported_category,Conventional OLIV category,high
+AB164,cloth_related_sign,catalogue_based,Textile sign candidate,medium
+A559,wool_logogram_candidate,catalogue_based,Proposed phonetic wool monogram,high
+MA-RU,wool_or_name_candidate,working,Monogram comparison but HT117a ambiguous,high
+KU-MI-NA,cumin_candidate,working,Diachronic lexical comparison not independently confirmed,medium
+SA-SA-ME,sesame_candidate,weak,Unverified lexical resemblance,low
+JA-NE,wine_word_candidate,weak,Semitic lexical resemblance without decisive sign pairing,low
+SA-RA2,administrative_heading,working,Recurring position in accounts,medium
+SA-RU,person_or_item,unknown,Repeated administrative entry,medium
+SU-PU,vessel_candidate,working,HT31 contextual grouping,medium
+QA-*56,vessel_candidate,working,HT31 contextual grouping,medium
+KA-RO-*56,vessel_candidate,working,HT31 contextual grouping,medium
+SU-*56-RA,vessel_candidate,working,HT31 contextual grouping,medium
+PA-TA-QE,vessel_candidate,working,HT31 contextual grouping,medium
+*56,unknown_phonetic_sign,unresolved,Variant normalization and contexts,high
+*79,unknown_sign,unresolved,Context KU-*79-NI and further words,medium
+*301,unknown_ritual_sign,unresolved,Formulaic inscription contexts,high
+*308,unknown_commodity_sign,unresolved,HT123/124 and other lists,high
+-TI,possible_ending,working,Stem-pair candidates and HT104 list,high
+-NA,possible_ending,weak,Post-hoc pattern unconfirmed,medium
+-RE,possible_person_name_ending,weak,Post-hoc distribution unconfirmed,medium
+I-,possible_prefix,weak,Ritual comparisons and lexical ambiguity,medium
+OLE+KI_to_KI-RO,abbreviation_hypothesis,unconfirmed_negative_direct_test,Zero joint records in 496 dual-layer records,high

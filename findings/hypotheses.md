@@ -46,3 +46,10 @@ Prerequisite: a prespecified set of historical place-name matches and sound mapp
 
 ## Reporting requirements
 Every new hypothesis must include the exact source and sample, alternative explanations, and a negative result section. Do not upgrade to "discovery" based on frequency or apparent etymology alone.
+
+
+## Update 2026-12-30: H17 controlled association test
+The exact word `ki-ro` and structured sign A618 have **no overlap in the 496 records with both layers** (14 A618, 12 KI-RO, 0 overlap; expected 0.339 under independence). H17 remains **WORKING but without supporting coattestation**; it should not be repeated as an established decipherment. A stronger analysis needs all relevant sign variants and matched site/genre controls.
+
+## Update 2026-12-30: corrected oil compound overlap
+Structured sign layer: A610 12 documents, A618 15, A622 13; pair intersections 6, 7 and 8; triple intersection **five** records. Earlier inconsistent reports are superseded. Snapshot hash and method in `results/snapshot_2026-12-30.json`.

@@ -34,3 +34,7 @@ In the previous conversation the KI = KI-RO reading was at times described too c
 
 ## Strategy
 Prefer a stable accounting function over a premature lexical translation; calculate independently using exact integer and fraction glyphs before assigning words. See `research/03_fractions.md` and `analysis/sign_cooccurrence.py`.
+
+
+## Newly computed KI-RO × A618 test (2026-12-30)
+The hypothesis that an oil-related KI component abbreviates KI-RO was checked in the merged corpus. Eligible documents must have both nonempty structured `signs` and a nonempty `words` list; **496** meet this condition. Structured A618 occurs in **14** eligible records; `ki-ro` in **12**; cooccurrence is **zero**. Therefore the simple 'co-occurs wherever KI-RO is written' prediction has **no supporting record** in the available double-annotated sample. The result does not exclude an association: the null expected overlap under naive independence is only 0.339 documents, and many documents lack a `words` layer. The registered hypothesis survives only as a question for a broader, palaeographically audited dataset. Avoid presenting the abbreviation as deciphered.

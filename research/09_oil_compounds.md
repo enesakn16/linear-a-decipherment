@@ -45,3 +45,24 @@ Reject or suspend if cooccurrence fails under proper controls, or if unequivocal
 
 ## Statistical next steps
 Run `analysis/sign_cooccurrence.py` for relevant codes. Join the results to `KI-RO` documents while deduplicating objects and tracking site/date. Never assume that raw records represent independent samples for a chi-squared or Fisher test.
+
+
+## Controlled negative test — 2026-12-30
+A **direct computation on the user-provided JSON snapshot** tested the proposed `KI-RO` ↔ `A618` (hypothesized OLE+KI) link. Restricting the population to records possessing **both nonempty `words` and nonempty structured `signs`**, there were **496 eligible records**. Among them:
+- 14 had `A618`;
+- 12 had the exact word `ki-ro`;
+- **0 had both**;
+- contingency table: sign+word 0, sign/no-word 14, word/no-sign 12, neither 470.
+
+This **does not confirm** the proposed KI = KI-RO abbreviation. The expectation under complete independence is only 14×12/496 ≈ **0.339** joint records; zero shared records is thus not powerful evidence of incompatibility. Furthermore, face-level recording, variant codes, local administrative genres and the limited `words` subset could conceal more relevant links.
+
+A recheck of structured sign cooccurrence (same snapshot) returned:
+- A610: 22 sign occurrences / 12 records;
+- A618: 20 / 15;
+- A622: 19 / 13;
+- A610∩A618 = **6** records; Jaccard **6/21 = 0.2857**;
+- A610∩A622 = **7**; Jaccard **7/18 = 0.3889**;
+- A618∩A622 = **8**; Jaccard **8/20 = 0.4000**;
+- all three = **5** records: HT 101, HT 28a, HT 42+59, HT 91, TY 3a.
+
+Earlier conversational figures such as 6 triple-overlap records or 7/8/9 structured pair counts came from mixed or inaccurate layers. Treat the figures above as the **verified structured-layer snapshot**, not universal Linear A census counts. See `results/snapshot_2026-12-30.json` and rerun the code.
