@@ -1,0 +1,52 @@
+{
+  "sha256": "c3cb6f3d63a9ae7f694080578217ea1180ab1d6f099fda22984613224148a02c",
+  "reproduced": {
+    "records": 692,
+    "types": 655,
+    "tokens": 925,
+    "RU": {
+      "types": 19,
+      "pairs": [
+        [
+          "KI-RU",
+          "KI-RO"
+        ],
+        [
+          "SA-RU",
+          "SA-RO"
+        ]
+      ]
+    },
+    "RE": {
+      "types": 32,
+      "pairs": [
+        [
+          "KU-RE",
+          "KU-RO"
+        ],
+        [
+          "NU-RE",
+          "NU-RO"
+        ],
+        [
+          "SI-DA-RE",
+          "SI-DA-RO"
+        ]
+      ]
+    },
+    "HT118": {
+      "first_sum": 35,
+      "written_total": 30,
+      "KI_sum": 15,
+      "written_KI": 15
+    }
+  },
+  "withdrawn_pairs": 7,
+  "not_reproduced": [
+    "stage 31/32 alignment",
+    "9000 simulations",
+    "stage 33 nested Fisher tables",
+    "external Linear B corpus",
+    "primary images"
+  ]
+}

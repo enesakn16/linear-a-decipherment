@@ -88,3 +88,9 @@ python analysis/excel_word_export.py /path/to/Linear_A_692.xlsx > words.txt
 python analysis/kober_scan.py words.txt
 python -m unittest discover -s tests -v
 ```
+
+## Stage 35 — v0.4.0 research milestone
+
+[Layer alignment](research/23_layer_alignment.md), [conditional morphology](research/24_conditional_morphology.md), [accounting controls](research/25_accounting_controls.md), [cross-script anchors](research/26_cross_script_anchors.md), [audit](findings/stages_31_35_audit.md), [results](results/stage_35_audit.json). Stage 35 corrected a vocabulary insertion bug: five observed internal RU/RO or RE/RO pairs, not twelve. Historical simulations and nested accounting tests are explicitly marked as not independently reproduced. No new phonetic value claimed.
+
+Run the corrected scanner with `python analysis/final_vowel_pairs.py words.txt`.
