@@ -1,0 +1,71 @@
+# Linear A Decipherment — Open Research Notebook
+
+**A reproducible, hypothesis-driven investigation of Linear A, Minoan administration, and Aegean scripts.**
+
+> **Research status: exploratory / not deciphered.** This project does **not** claim to have deciphered Linear A. It distinguishes attested inscriptions, conventional sign readings, independent computational observations, and speculative linguistic interpretations.
+
+## What this repository contains
+
+This project documents a cumulative research dialogue through **30 December 2026** and turns it into an auditable, English-language working archive. Its main threads are:
+
+1. **Corpus provenance and validation:** 1,884 JSON records are *records*, not 1,884 independent inscriptions; duplicated faces, joined tablets, variant encodings and conflicting source layers matter.
+2. **Accounting:** `KU-RO` (total), `PO-TO-KU-RO` (aggregate total) and the contested use of `KI-RO` (shortfall, obligation or remainder).
+3. **Numerals and fractions:** explicit arithmetic tests rather than assuming any uncertain fractional reading.
+4. **Administrative formulae and morphology:** word-final `-TI`, `-NA`, `-RE`; prefix `I-`; ritual sequences with `*301`, none of which is automatically a grammatical morpheme.
+5. **Commodities:** wine, olives and oil, grain, spices, wool, textiles and containers; distinguished from the unknown Minoan **spoken names** for those commodities.
+6. **Compound signs:** A500–A699, especially `A608`, `A610`, `A618`, `A619`, `A620`, `A622`, `A646` and the proposed oil-series correspondences.
+7. **Falsifiable hypotheses:** `OLE+KI` versus `KI-RO`, oil-subcategory quantities, `MA-RU` as a wool-related reading, `KU-MI-NA` as a cumin candidate, and alternative readings of `*56`.
+
+## Start here
+
+| Document | Purpose |
+| --- | --- |
+| [Research methodology](research/00_methodology.md) | Levels of evidence, controls, and failure modes |
+| [Corpus validation](research/01_corpus_validation.md) | Provenance, sample bias, and layer conflicts |
+| [Accounting](research/02_accounting.md) | `KU-RO`, `KI-RO`, sample tablets |
+| [Fractions](research/03_fractions.md) | Numerical uncertainty and worked tests |
+| [Morphology](research/04_morphology.md) | Suffix and sequence hypotheses |
+| [Ritual texts](research/05_ritual_formulae.md) | `*301` formulaic sequences |
+| [Places and names](research/06_toponyms_persons.md) | Onomastics and geographic comparisons |
+| [Food and containers](research/07_commodities.md) | Wine, plants, spices, vessels |
+| [Wool and textiles](research/08_textiles.md) | `MA-RU`, monograms, textile markers |
+| [Oil classification](research/09_oil_compounds.md) | A610/A618/A622 and the `KI` proposal |
+| [Unknown signs](research/10_undecided_signs.md) | `*56`, `*79`, `*301`, `*308` |
+| [Hypothesis register](findings/hypotheses.md) | Predictions, falsifiers, status |
+| [Corrections & limitations](findings/corrections.md) | Explicitly retracts overly strong past claims |
+| [Reproduction](data/README.md) | Obtain upstream source legally; rerun scripts |
+| [Bibliography](references/bibliography.md) | Scholarly and corpus references |
+
+## Reproducing the analysis
+
+Use Python 3.10+; the scripts use the standard library only. **The third-party corpus is not redistributed here pending a per-source licence audit.** Obtain the version you are allowed to use from its primary provider and put it at `data/corpus.json`.
+
+```bash
+python analysis/corpus_audit.py data/corpus.json
+python analysis/word_inventory.py data/corpus.json
+python analysis/sign_cooccurrence.py data/corpus.json A610 A618 A622
+python analysis/tablet_inspector.py data/corpus.json "HT 104"
+python -m unittest discover -s tests -v
+```
+
+The corpus used in our exploratory work contained **1,884 records**, **695 nonempty word-list records**, **762 sign-list records**, and **1,709 nonempty Unicode-text records**. These are layer-specific *counts*, not a quantity of independently read texts. Exact results should be recalculated for the uploaded file; see the provenance document and reproducible scripts.
+
+## Scientific cautions
+
+- Conventional Linear A syllabic transliteration borrows many sign values from Linear B; this does not imply that Linear A is Greek.
+- A known commodity logogram does not tell us the Minoan word for that product.
+- `KA+PO` and `KA-PO` must not be assumed identical; graphic arrangement matters.
+- Coincidence, selection bias, document-face duplication, incomplete epigraphy, ambiguous Unicode glyphs, and hypothesized fractional values can all create spurious results.
+- No speculative etymology is presented as an accepted translation.
+
+## Source and licensing
+
+**Corpus provenance:** M. Navarre, [`Navarre-AI/linear-a`](https://github.com/Navarre-AI/linear-a), with its own per-file source and licensing rules. The source repository documents a **CC BY / CC BY-NC-SA split** for different material and describes data corrections and withdrawn findings. We do **not** sublicense those underlying data as our own. SigLA (Salgarella & Castellan), GORILA (Godart & Olivier), and other scholarly editions retain their original attribution and rights. For exact terms, consult upstream `LICENSE` and `CREDITS.md`.
+
+The English analyses, hypothesis tables and original Python code in this repository are newly authored for this project. No third-party facsimiles or publisher PDFs are redistributed.
+
+## Credit and scope
+
+Research coordination: [Enes](https://github.com/enesakn16). Research documentation, exploratory computation and editorial assistance: OpenAI ChatGPT. Any substantive interpretation requires independent epigraphic and linguistic peer review.
+
+**Version:** preliminary research archive, 2026-12-30. **Not a scholarly publication or a decipherment announcement.**
